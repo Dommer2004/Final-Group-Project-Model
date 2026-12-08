@@ -1,16 +1,3 @@
-The data that is stored with this python coding file basically has imported packages which conveys a timer, OS (Operating System), Serial Communication Protocol,
-and an OpenCv Web Camera, and an ultralytics installation derived from the Yolo (You Only Look Once) AI Model. To list each step in chronological order after the 
-import package lines The setting feature is declared that displays the YOLO AI Nano 11 Model, and also providing data types for the the Camera's Index, Frame Width/
-Height, and the Inference Size for it. The Python Code stores a COM8 Arduino Serial Port, with a Baud Rate of 9600, as well as delay instance variables for a Distraction
-and the alarm within the study system. Some target class objects that we applied to train our model on was using a person (or one of the students in the group), a cell phone,
-reading book, laptop device, and a tablet. Some other programming classes, and objects were initialized as well, particularly with the format timer in the durations
-of seconds, minutes, and hours that was consistent of. What additionally was Initialized was the Hardware, and Timer conventions which declared some exception handling
-(Try block), print statements, and also selections like if & else coding keywords. The selection statements were ideally used with the detection for indicating each 
-programming objects, and the frequncy of when both distractions occur, and the alarm feature is sounded. We also encoded the Arduino + Alarm code syntax with the serial
-communication then the Webcam display representing some more print and selection statements, including a looping technique. Eventually when towards when the algorthims 
-reached the finally code keyword, it finished off with exception handlers, leading to the final distraction/elapsed time which ended with printing the output for the
-Python Code Project, and the StudyAI model stopping. 
-
 
 
 Python Code: [python_code.py](https://github.com/user-attachments/files/35921443/python_code.py)
