@@ -106,7 +106,7 @@ reached the finally code keyword, it finished off with exception handlers, leadi
 Python/Raspberry Code Project, and the StudyAI model stopping. 
 
 
-The Python Coding Project can be found on Python_Code.py content file associated with GitHub
+Here is the document file link to the Python Code for the StudyAI model: https://github.com/user-attachments/files/36068415/python_code.1.py
 
 6a. Arduino Sketch Code Instructions:
 
